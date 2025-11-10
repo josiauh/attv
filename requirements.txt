@@ -1,0 +1,4 @@
+moviepy>=2.2.1
+pillow>=11.2.1
+numpy>=2.2.6
+ijson>=3.4.0.post0

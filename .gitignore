@@ -1,0 +1,8 @@
+attachments/*
+!attachments/compile.py
+avatars/
+attv.json
+# yes. there is a leaderboard. you can code that yourself
+leaderboard.py
+*/__pycache__/
+*.pyc
